@@ -1,2 +1,1 @@
-# IoT-Botnet-Detection-Simulator
-IoT Botnet Behaviour Simulation using ESP32-S3 and Arduino IDE. Demonstrates simulated normal and suspicious IoT device behaviour for cybersecurity and digital forensics learning.
+An ESP32-S3 based IoT Botnet Behaviour Simulation project developed using Arduino IDE to demonstrate, generate, and monitor simulated normal and suspicious IoT device activity. The project explores IoT security concepts, behavioural monitoring, and botnet-related activity patterns in the context of cybersecurity and digital forensics.
